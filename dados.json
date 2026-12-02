@@ -366,6 +366,18 @@
    "txt": "Prezadas colaboradoras e prezados colaboradores, informamos que os dias 24, 25 e 31 de dezembro serão considerados dias de pagamento de horas extras, cobrindo todo o período de expediente.",
    "data": "2026-12-01",
    "clis": []
+  },
+  {
+   "id": "i1796222510ad26",
+   "criado": 1796222510041,
+   "area": "trein",
+   "sub": "Treinamento",
+   "tit": "Capacitação Técnica Essencial para o Corpo Técnico",
+   "txt": "Prezadas colaboradoras e colaboradores do corpo técnico da Léah Estética, convocamos a todos para um importante treinamento técnico no dia 14/12. Abordaremos técnicas de avaliação, os procedimentos de depilação a laser, a excelência no atendimento ao cliente e a execução aprimorada dos procedimentos. Sua presença é fundamental para o desenvolvimento contínuo de nossas equipes e para a qualidade dos serviços prestados em nossas unidades.",
+   "data": "2026-12-14",
+   "hora": "09:00",
+   "quem": "Corpo Técnico",
+   "clis": []
   }
  ],
  "equipe": [
