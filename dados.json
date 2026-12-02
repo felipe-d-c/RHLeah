@@ -1,19 +1,6 @@
 {
  "itens": [
   {
-   "id": "i1",
-   "clis": [
-    "Treze Tílias"
-   ],
-   "criado": 1,
-   "area": "com",
-   "sub": "Aviso importante",
-   "tit": "Feriado nacional de Finados",
-   "data": "2026-11-02",
-   "imp": true,
-   "txt": "Dia 02/11 é feriado nacional de Finados. Voltamos à programação normal na terça-feira, dia 03/11."
-  },
-  {
    "id": "i2",
    "clis": [
     "Treze Tílias"
@@ -303,17 +290,6 @@
    "txt": "Conserva, limpa e higieniza ambientes, setores e postos de trabalho, faz a coleta de lixo, varrição, lavação, limpeza de vidros, janelas, pisos, paredes, mobiliários e acessórios e organiza setores e ambientes.\nJornada: 22 horas semanais."
   },
   {
-   "id": "i17949160919e9b",
-   "criado": 1794916091361,
-   "area": "com",
-   "sub": "Aviso importante",
-   "tit": "Comunicado RH: Feriado Dia da Consciência Negra",
-   "txt": "Prezadas colaboradoras, gostaríamos de lembrar que na próxima sexta-feira dia 20 de novembro, celebraremos o Dia da Consciência Negra. Este é um momento importante para refletirmos sobre a importância da igualdade racial e o legado da cultura afro-brasileira. A Léah Estética valoriza a diversidade e o respeito entre todos. Desejamos a todos um dia de reflexão e conscientização.",
-   "data": "2026-11-20",
-   "imp": true,
-   "clis": []
-  },
-  {
    "id": "i1795435342ca07",
    "criado": 1795435342989,
    "area": "pol",
@@ -334,16 +310,6 @@
    "txt": ""
   },
   {
-   "id": "i17954368234712",
-   "criado": 1795436823668,
-   "area": "com",
-   "sub": "Aviso importante",
-   "tit": "Feliz Dia da Biomédica!",
-   "txt": "Neste dia 20 de novembro, celebramos o Dia da Biomédica. Queremos reconhecer e agradecer a cada uma de vocês, peças tão importantes para o sucesso da Léah Estética. Sua dedicação, conhecimento e profissionalismo são essenciais para os resultados que entregamos. Parabéns pelo seu dia e por toda a sua contribuição!",
-   "data": "2026-11-20",
-   "clis": []
-  },
-  {
    "id": "i179543771782b1",
    "criado": 1795437717877,
    "area": "nov",
@@ -360,6 +326,45 @@
    "sub": "Novidade",
    "tit": "Treze Tílias está se transformando",
    "txt": "A nossa unidade de Treze Tílias está passando por mudanças na estrutura. Estamos em obras para receber você ainda melhor: mais conforto, mais beleza e mais cuidado.\nAqui, tudo se transforma, a começar pela nossa casa.",
+   "clis": []
+  },
+  {
+   "id": "i17962220275bd8",
+   "criado": 1796222027428,
+   "area": "com",
+   "sub": "Aviso importante",
+   "tit": "Aviso de RH: Preparando para o Natal!",
+   "txt": "Prezados colaboradores, escrevemos para lembrar que o dia 24 de dezembro é véspera de Natal. É um momento especial para estarmos com nossos entes queridos. Agradecemos a dedicação de todos ao longo do ano. Desejamos que celebrem com alegria e paz. A Léah Estética agradece a cada um de vocês.",
+   "data": "2026-12-24",
+   "clis": []
+  },
+  {
+   "id": "i1796222088e344",
+   "criado": 1796222088518,
+   "area": "com",
+   "sub": "Aviso importante",
+   "tit": "Boas Festas! Um Natal de Luz e Alegria para Todos",
+   "txt": "Prezados colaboradores, o Natal está chegando e com ele a oportunidade de celebrar as conquistas e renovar as energias. Nesta data especial, queremos agradecer a dedicação de cada um de vocês que fazem a Léah Estética se transformar e crescer. Que o espírito natalino ilumine nossos lares e corações, trazendo paz, alegria e prosperidade. Agradecemos por fazerem parte da nossa história e desejamos um Feliz Natal e um próspero Ano Novo a todos!",
+   "data": "2026-12-25",
+   "clis": []
+  },
+  {
+   "id": "i17962221509114",
+   "criado": 1796222150615,
+   "area": "com",
+   "sub": "Aviso importante",
+   "tit": "Véspera de Ano Novo!",
+   "txt": "Prezadas colaboradoras e prezados colaboradores, o dia 31 de dezembro, véspera de Ano Novo, se aproxima. Gostaríamos de desejar a todos um excelente final de ano, repleto de paz e alegria. Lembramos que o dia 31 será um dia especial para celebrarmos as conquistas e nos prepararmos para um novo ciclo. Agradecemos a dedicação de todos ao longo deste ano. Que 2024 seja um ano de muito sucesso e realizações para toda a família Léah Estética.",
+   "clis": []
+  },
+  {
+   "id": "i17962222676580",
+   "criado": 1796222267269,
+   "area": "com",
+   "sub": "Comunicado",
+   "tit": "Aviso de RH: Pagamento de Horas para as Festas de Fim de Ano",
+   "txt": "Prezadas colaboradoras e prezados colaboradores, informamos que os dias 24, 25 e 31 de dezembro serão considerados dias de pagamento de horas extras, cobrindo todo o período de expediente.",
+   "data": "2026-12-01",
    "clis": []
   }
  ],
