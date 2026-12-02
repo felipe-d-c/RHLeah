@@ -370,9 +370,14 @@ function anivCard(E){var mm=HJ.slice(5,7),hd=HJ.slice(5),nome=MESES[hoje.getMont
 function rkQuando(s){var m=String(s||'').match(/^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})/);return m?m[3]+'/'+m[2]+' às '+m[4]+':'+m[5]:''}
 function nomeCurto(n){var P=/^(d[aeo]s?|e)$/i,w=String(n).trim().split(/\s+/).filter(function(x){return!P.test(x)});return w.slice(0,2).join(' ')}
 function podio(T){return'<div class="pod">'+[1,0,2].map(function(i){var t=T[i];return t?'<div class="pc p'+t.pos+'" title="'+esc(t.nome)+'"><div class="pn">'+esc(nomeCurto(t.nome))+'<small>'+esc(t.cli)+'</small></div><div class="pb"><b>'+t.pos+'</b></div></div>':''}).join('')+'</div>'}
-function rankCard(){var ym=HJ.slice(0,7),ok=RK&&RK.mes===ym&&RK.top&&RK.top.length,h='<div class="card" id="rk"><h3>Top 5 vendedoras de '+MESES[hoje.getMonth()]+'</h3>';
- h+=ok?podio(RK.top)+RK.top.slice(3,5).map(function(t){return'<div class="row pr"><div class="rkp'+(t.pos===1?' p1':'')+'">'+t.pos+'º</div><div class="who">'+esc(t.nome)+'<small>'+esc(t.cli)+'</small></div></div>'}).join(''):emp(RK&&RK.mes!==ym?'Um novo mês começou. O ranking aparece após a atualização desta noite.':'O ranking aparece aqui assim que for calculado.');
- return h+'<div class="rkf"><span>'+(RK&&RK.atualizado_em?'Atualizado em '+esc(rkQuando(RK.atualizado_em)):'')+(RKMSG?' · '+esc(RKMSG):'')+'</span><button type="button" class="btn" data-rk="1">Atualizar</button></div></div>'}
+var RK_DIAS_ANT=5;
+function rkFonte(){var ym=HJ.slice(0,7),pd=new Date(hoje.getFullYear(),hoje.getMonth()-1,1),pm=iso(pd).slice(0,7),has=function(x){return x&&x.top&&x.top.length},cur=RK&&RK.mes===ym&&has(RK)?RK:null,ant=null;
+ if(RK){if(RK.anterior&&RK.anterior.mes===pm&&has(RK.anterior))ant=RK.anterior;else if(RK.mes===pm&&has(RK))ant=RK}
+ if(ant&&(!cur||cur.top.length<5||hoje.getDate()<=RK_DIAS_ANT))return{d:ant,prev:true,nome:MESES[pd.getMonth()]};
+ return{d:cur,prev:false,nome:MESES[hoje.getMonth()]}}
+function rankCard(){var F=rkFonte(),ok=!!F.d,h='<div class="card" id="rk"><h3>Top 5 vendedoras de '+F.nome+'</h3>';
+ h+=ok?podio(F.d.top)+F.d.top.slice(3,5).map(function(t){return'<div class="row pr"><div class="rkp'+(t.pos===1?' p1':'')+'">'+t.pos+'º</div><div class="who">'+esc(t.nome)+'<small>'+esc(t.cli)+'</small></div></div>'}).join(''):emp(RK&&RK.mes!==HJ.slice(0,7)?'Um novo mês começou. O ranking aparece após a atualização desta noite.':'O ranking aparece aqui assim que for calculado.');
+ return h+'<div class="rkf"><span>'+(F.prev?'Mês fechado · o de '+MESES[hoje.getMonth()]+' entra em breve':(RK&&RK.atualizado_em?'Atualizado em '+esc(rkQuando(RK.atualizado_em)):''))+(RKMSG?' · '+esc(RKMSG):'')+'</span><button type="button" class="btn" data-rk="1">Atualizar</button></div></div>'}
 function atualizaRank(b){b.disabled=true;b.textContent='Atualizando…';var antes=RK&&RK.atualizado_em;
  fetch('ranking.json?v='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){RK=j;RKMSG=(antes&&j.atualizado_em===antes)?'já está na versão mais recente':''}).catch(function(){RKMSG='não foi possível atualizar agora'}).then(function(){var el=$('rk');if(el)el.outerHTML=rankCard()})}
 function mesesCasa(adm){var a=P(adm),m=(hoje.getFullYear()-a.getFullYear())*12+hoje.getMonth()-a.getMonth();if(hoje.getDate()<a.getDate())m--;return m}
