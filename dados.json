@@ -388,15 +388,6 @@
    "clis": []
   },
   {
-   "id": "i1797531794a0fb",
-   "criado": 1797531794410,
-   "area": "rec",
-   "sub": "Destaque do mês",
-   "tit": "Equipe Léah Estética: Capacitação e Excelência",
-   "txt": "É com grande satisfação que compartilhamos os novos certificados da nossa equipe técnica. Este reconhecimento valida o treinamento contínuo e a dedicação de todos em oferecer o padrão de excelência Léah Estética.",
-   "clis": []
-  },
-  {
    "id": "i1797531829f770",
    "criado": 1797531829763,
    "area": "rec",
@@ -435,6 +426,15 @@
    "clis": [],
    "txt": "",
    "foto": "fotos/i17975319478189-1797531947.jpg"
+  },
+  {
+   "id": "i1797532076393c",
+   "criado": 1797532076840,
+   "area": "rec",
+   "sub": "Destaque do mês",
+   "tit": "Equipe Léah Estética: Capacitação e Excelência",
+   "txt": "É com grande satisfação que compartilhamos os novos certificados da nossa equipe técnica. Este reconhecimento valida o treinamento contínuo e a dedicação de todos em oferecer o padrão de excelência Léah Estética.",
+   "clis": []
   }
  ],
  "equipe": [
