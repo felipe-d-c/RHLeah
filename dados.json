@@ -12,17 +12,6 @@
    "txt": "Léah Transforma"
   },
   {
-   "id": "i3",
-   "clis": [
-    "Treze Tílias"
-   ],
-   "criado": 3,
-   "area": "desafio",
-   "mes": "2026-11",
-   "tit": "Desafio da gentileza",
-   "txt": "Todos os dias, faça uma pequena gentileza para alguém da equipe: um elogio sincero, uma ajuda com a tarefa ou um agradecimento.\nNo fim do mês, conte ao RH a gentileza que mais marcou você."
-  },
-  {
    "id": "i10",
    "clis": [
     "Treze Tílias"
@@ -389,6 +378,15 @@
    "txt": "É com grande satisfação que compartilhamos os novos certificados da nossa equipe técnica. Este reconhecimento valida o treinamento contínuo e a dedicação de todos em oferecer o padrão de excelência Léah Estética.",
    "clis": [],
    "foto": "fotos/i17975301615ddd-1797530161.jpg"
+  },
+  {
+   "id": "i1797530599c9aa",
+   "criado": 1797530599100,
+   "area": "desafio",
+   "tit": "O desafio: TRANSFORMA NA PRÁTICA! Cada colaborador será convidado a realizar 5 atitudes:",
+   "txt": "Olá equipe Léah Estética! Nosso desafio mensal é o 'TRANSFORMA NA PRÁTICA!'. Convidamos cada um de vocês a realizar 5 atitudes: Tenha iniciativa, Reconheça um colega, Aprenda algo novo, traga Novas ideias e Seja protagonista. Pequenas atitudes transformam nosso dia a dia e impulsionam nosso crescimento. Vamos juntos construir o futuro que desejamos!",
+   "mes": "2026-12",
+   "clis": []
   }
  ],
  "equipe": [
